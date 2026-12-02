@@ -99,7 +99,7 @@ Quarter        = "Q" & ROUNDUP(MONTH(Order Date)/3, 0)
 
 ## 👋 About Me
 
-I'm **Shubhankar (Suvo) Mondal**, based in Kolkata, India. I work as a Junior Accountant, where my day-to-day is Tally Prime, GST reconciliation (GSTR-1/3B), TDS and stock reconciliation. I also hold a B.Tech in Mechanical Engineering (DGPA 8.57). That mix of accounting discipline and an engineering mindset is why I enjoy data work: I like numbers that reconcile and insights that someone can act on.
+I'm **Shubhankar Mondal**, based in Kolkata, India. I work as a Junior Accountant, where my day-to-day is Tally Prime, GST reconciliation (GSTR-1/3B), TDS and stock reconciliation. I also hold a B.Tech in Mechanical Engineering (DGPA 8.57). That mix of accounting discipline and an engineering mindset is why I enjoy data work: I like numbers that reconcile and insights that someone can act on.
 
 I'm moving into **data analytics** and looking for a Data Analyst or Business/Finance Analyst role.
 
